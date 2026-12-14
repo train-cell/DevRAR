@@ -1,0 +1,23 @@
+name: Feature Request
+description: Propose a new metric, Story chapter, visualization, or CLI option
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Problem / motivation
+      description: What insight or developer recap experience would this unlock?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence & privacy considerations
+      description: How does this stay evidence-backed (no invented stats) and local-first?

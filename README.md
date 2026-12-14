@@ -1,5 +1,11 @@
 # DevRAR
 
+[![CI](https://github.com/train-cell/DevRAR/actions/workflows/ci.yml/badge.svg)](https://github.com/train-cell/DevRAR/actions/workflows/ci.yml)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
+[![Local-First](https://img.shields.io/badge/Privacy-100%25_Local--First-34C759?style=flat-square)](#privacy-and-honesty-rules)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
+[![Discussions](https://img.shields.io/badge/GitHub-Discussions-6E5494?style=flat-square&logo=github)](https://github.com/train-cell/DevRAR/discussions)
+
 ### Your AI coding, rated and wrapped.
 
 A private, local-first recap of your work with coding agents. Start in your terminal; finish with a colourful, interactive Developer Wrapped in your browser.
@@ -33,7 +39,7 @@ A private, local-first recap of your work with coding agents. Start in your term
 Requires Python 3.11+ and Git for repository activity.
 
 ~~~console
-git clone --branch codex/full-vision-recap https://github.com/train-cell/DevRAR.git
+git clone https://github.com/train-cell/DevRAR.git
 cd DevRAR
 python -m venv .venv
 ~~~
@@ -57,7 +63,7 @@ python -m pip install -e .
 devrar wrap --demo --output ./devrar-reports --open
 ~~~
 
-The package is not published to a package registry yet. These preview instructions use the implementation branch while its pull request is under review.
+The package is not published to a package registry yet — install directly from `main` as shown above.
 
 ## Read selected local history
 
@@ -148,6 +154,14 @@ Read [the product brief](DevRAR.md), [the visual brief](DESIGN-BRIEF.md), [the i
 Debra is the selected narrator/persona reference. This preview uses original text and a typographic “D” treatment; no television screenshots, clips, actor likenesses or third-party character artwork are bundled.
 
 The shipped UI, inline SVG artwork and synthetic preview are project-authored. Inter, Space Grotesk and JetBrains Mono are bundled with their OFL notices and embedded in each offline HTML report. No vendor artwork is distributed. See [asset provenance](docs/assets.md).
+
+## Contributing & Community
+
+Contributions are welcome — from new coding-agent source adapters and parser tests to Story visualizations and rubric calibration!
+
+- Read [CONTRIBUTING.md](CONTRIBUTING.md) for development commands, 100% test coverage requirements, and synthetic fixture guidelines.
+- Open a [Bug Report, Feature Request, or New Source Adapter Request](https://github.com/train-cell/DevRAR/issues/new/choose) or join [GitHub Discussions](https://github.com/train-cell/DevRAR/discussions).
+- Please follow our [Code of Conduct](CODE_OF_CONDUCT.md) and report privacy or security issues privately per [SECURITY.md](SECURITY.md).
 
 ## License
 

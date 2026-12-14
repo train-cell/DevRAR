@@ -1,0 +1,24 @@
+name: New Source Adapter Request
+description: Request support for another local coding agent or developer tool export format
+title: "[Adapter]: "
+labels: ["new-adapter", "enhancement"]
+body:
+  - type: input
+    id: tool_name
+    attributes:
+      label: Tool / Coding Agent Name
+      placeholder: "e.g., Cursor, Aider, Windsurf, Goose"
+    validations:
+      required: true
+  - type: textarea
+    id: format
+    attributes:
+      label: Local log / export format
+      description: Describe the documented local file path and JSONL/SQLite/JSON schema with a small synthetic example (no private transcripts).
+    validations:
+      required: true
+  - type: textarea
+    id: fields
+    attributes:
+      label: Recorded fields available
+      description: Which fields are natively recorded (sessions, prompts, responses, tool calls, token usage, timestamps)?

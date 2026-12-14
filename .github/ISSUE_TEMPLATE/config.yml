@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GitHub Discussions (Q&A, ideas & Wrapped showcase)
+    url: https://github.com/train-cell/DevRAR/discussions
+    about: Ask questions, share synthetic/aggregate Wrapped cards, or discuss new metrics and adapters.
+  - name: Security Advisory
+    url: https://github.com/train-cell/DevRAR/security/advisories/new
+    about: Report a privacy leak, XSS/HTML injection, or security vulnerability privately.
